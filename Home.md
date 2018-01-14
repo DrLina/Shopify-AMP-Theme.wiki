@@ -12,9 +12,9 @@ Google AMP certified websites have rapid loading speeds because their content is
 
 AMP enabled websites will show an “AMP” or flash logo in Google search results for mobile devices. More details in https://www.ampproject.org/
 
-![Shopify AMP Theme](https://cdn.shopify.com/s/files/1/2473/5582/files/amp5.png?16270422803215582758)
-
 Implementation of AMP has been proven to increase conversions and decrease bounce rates for all types of business, including e-commerce. Introducing AMP websites would provide Shopify merchants with a competitive advantage over other online stores by improving mobile experience and loading times. Below are some case study examples of e-commerce merchants which have benefited from AMP implementation: 
+
+![Shopify AMP Theme](https://cdn.shopify.com/s/files/1/2473/5582/files/amp5.png?16270422803215582758)
 
 •	Fastcommerce, page speed increased by 2.5x and mobile conversion rates increased by 15% (Jun 2017).
 
@@ -30,6 +30,7 @@ Although Google AMP increase conversions of Shopify shops. As I asked Shopify, t
 
 Shopify-AMP-Theme makes impossible possible. Written from scratch using Google AMP, Shopify-AMP-Theme uses the same code for Desktop and Mobile, and is clearly structured with pure AMP and CSS. Shopify-AMP-Theme should be the first and only working Shopify theme, which is validated and cached by Google AMP.
 
+![Shopify AMP Sample](https://cdn.shopify.com/s/files/1/2473/5582/files/amp6.jpg?16270422803215582758)
 
 Features include:
 
