@@ -59,6 +59,8 @@ Searching "pure organic baby socks" in google, a list of our pages, including ho
 
 You are more than welcome to test our theme performance in Google’s PageSpeed Insights (https://developers.google.com/speed/pagespeed/insights/). 
 
+![Shopify AMP Theme Performance](https://cdn.shopify.com/s/files/1/2473/5582/files/amp3_965c34a9-0ad2-4045-92e8-6353b5f8bcf5.png?5840517985285810284)
+
 
 
 
