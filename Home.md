@@ -2,17 +2,17 @@
 
 ![Shopify AMP Theme](https://cdn.shopify.com/s/files/1/2473/5582/files/amp1.png?16077462221665486257)
 
-This is the first and only working Shopify theme to provide a fully Google AMP compatible website template, allowing merchants to create online stores which are consistently high-performing, fast and beautiful across many different devices and distribution platforms.
+This is the first and the only available working Shopify theme, which provides a fully Google AMP compatible website template, allowing merchants to create online stores which are consistently high-performing, fast and beautiful across many different devices and distribution platforms.
 
 # Problem
-Most e-commerce websites, including those made using Shopify, are poorly optimised for the mobile experience. Issues such as render-blocking JavaScript/CSS as well as non-optimised images detract from the user’s impression of an online store. This decreases user engagement and might drive away potential customers. Furthermore, failure to implement techniques such as visible content prioritisation and leveraged browser caching results in webpages loading very slowly. These long loading times can cause irritation and frustration for the user, further decreasing their satisfaction and likelihood of engagement. 
+Most e-commerce websites, including those who are using Shopify themes, are poorly optimised for the mobile experience. Issues such as render-blocking JavaScript/CSS as well as non-optimised images detract from the users' impression of an online store. This decreases user engagement and might drive away potential customers. Furthermore, failure to implement techniques such as visible content prioritisation and leveraged browser caching results in webpages loading very slowly. These long loading times can cause irritation and frustration for the user, further decreasing their satisfaction and likelihood of engagement.
 
 # Google AMP
-Google AMP certified websites have rapid loading speeds because their content is cached using Google’s servers. This means that webpages published in the AMP format load instantly, providing users with a smooth and engaging experience for both mobile and desktop. 
+Google AMP certified websites have faster loading speeds because their content is cached using Google’s servers. This means that webpages published in the AMP format load instantly, providing users with a smooth and engaging experience for both mobile and desktop.
 
-AMP enabled websites will show an “AMP” or flash logo in Google search results for mobile devices. More details in https://www.ampproject.org/
+Please note that AMP enabled websites will show an “AMP” or flash logo in Google search results for mobile devices. More details in https://www.ampproject.org/
 
-Implementation of AMP has been proven to increase conversions and decrease bounce rates for all types of business, including e-commerce. Introducing AMP websites would provide Shopify merchants with a competitive advantage over other online stores by improving mobile experience and loading times. Below are some case study examples of e-commerce merchants which have benefited from AMP implementation: 
+Implementation of AMP has been proven to increase conversions and decrease bounce rates for all types of business, including e-commerce. Introducing AMP websites would provide Shopify merchants with a competitive advantage over other online stores by improving mobile experience and loading times. Below are some case study examples of e-commerce merchants which have benefited from AMP implementation:
 
 ![Shopify AMP Theme](https://cdn.shopify.com/s/files/1/2473/5582/files/amp5.png?16270422803215582758)
 
@@ -26,9 +26,9 @@ Implementation of AMP has been proven to increase conversions and decrease bounc
 
 
 # Shopify with Google AMP
-Although Google AMP increase conversions of Shopify shops. As I asked Shopify, they will NOT support AMP in a short time due to technical issues. Some existing Shopify apps convert blog or product pages into a separate AMP page, but none of them can convert Home page.
+Although Google AMP should increase conversions of Shopify mechants' websites, when I contacted Shopify, they do NOT have plan to support AMP in the short-term due to some technical issues. Some existing Shopify apps can convert blog or product pages into AMP page separately, but none of them can convert the Homepage.
 
-Shopify-AMP-Theme makes impossible possible. Written from scratch using Google AMP, Shopify-AMP-Theme uses the same code for Desktop and Mobile, and is clearly structured with pure AMP and CSS. Shopify-AMP-Theme should be the first and only working Shopify theme, which is validated and cached by Google AMP.
+This Shopify-AMP-Theme makes impossible possible. Written from scratch using Google AMP, the Shopify-AMP-Theme uses the same code for Desktop and Mobile, and is clearly structured with pure AMP and CSS. The Shopify-AMP-Theme should be the first and the only working Shopify theme with AMP enabled, which is validated and cached by Google AMP.
 
 ![Shopify AMP Sample](https://cdn.shopify.com/s/files/1/2473/5582/files/amp6.jpg?16270422803215582758)
 
@@ -48,16 +48,16 @@ Features include:
 
 
 # Development Plan
-Version 0.1 has been completed and currently supports a single-product layout. We are working on supporting other popular layouts for Shopify merchants. 
+Version 0.1 has been completed and currently supports a single-product layout. We are working on supporting other popular layouts for Shopify merchants.
 
 Other Shopify-AMP apps including reviews, notices are on the way.
 
 # Testing Website
-Our sample website is launched at https://www.babysocks.uk/. 
+Our sample website is launched at https://www.babysocks.uk/.
 
 Searching "pure organic baby socks" in google, a list of our pages, including home page, product and blog will show up as Google AMP cached pages. Click on the links, and test our consistently fast, beautiful and high-performing theme across devices and distribution platforms.
 
-You are more than welcome to test our theme performance in Google’s PageSpeed Insights (https://developers.google.com/speed/pagespeed/insights/). 
+You are more than welcome to test our theme performance in Google’s PageSpeed Insights (https://developers.google.com/speed/pagespeed/insights/).
 
 ![Shopify AMP Theme Performance](https://cdn.shopify.com/s/files/1/2473/5582/files/amp3_965c34a9-0ad2-4045-92e8-6353b5f8bcf5.png?5840517985285810284)
 
